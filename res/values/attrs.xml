@@ -242,4 +242,12 @@
         <!-- If true then we can use enabled/disabled by admin strings for summary. -->
         <attr name="useAdminDisabledSummary" format="boolean" />
     </declare-styleable>
+
+    <!-- For IntervalSeekBar (animation scale slider) -->
+    <declare-styleable name="IntervalSeekBar">
+        <attr name="minI" format="float" />
+        <attr name="maxI" format="float" />
+        <attr name="defaultValuePure" format="float" />
+        <attr name="digits" format="integer" />
+    </declare-styleable>
 </resources>
