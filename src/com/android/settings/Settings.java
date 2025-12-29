@@ -1524,4 +1524,5 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
     public static class NetworkTrafficSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class DoubleTapSleepSettingsActivity extends SettingsActivity { /* empty */ }
 }
