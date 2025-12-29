@@ -89,6 +89,11 @@
         android:summary="@string/summary_placeholder" />
 
     <Preference
+        android:key="battery_spoof"
+        android:title="@string/battery_spoof_title"
+        android:summary="@string/summary_placeholder" />
+
+    <Preference
         android:key="app_language_setting"
         android:title="@string/app_locale_preference_title"
         android:summary="@string/summary_placeholder"
@@ -237,6 +242,5 @@
         android:title="@string/ras_store_description_text"
         android:order="10000"
         settings:controller="com.android.settings.applications.appinfo.RegisteredAppStoreFooterPreferenceController" />
-
 </PreferenceScreen>
 
