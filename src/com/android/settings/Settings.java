@@ -1524,6 +1524,7 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
     public static class NetworkTrafficSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class DisplayRotationSettingsActivity extends SettingsActivity { /* empty */ }
     public static class DoubleTapSleepSettingsActivity extends SettingsActivity { /* empty */ }
     public static class HideAppListSettingsActivity extends SettingsActivity { /* empty */ }
     public static class AppSpecificRefreshRateSettingsActivity extends SettingsActivity { /* empty */ }
