@@ -167,6 +167,7 @@ import com.android.settings.location.LocationSettings;
 import com.android.settings.location.WifiScanningFragment;
 import com.android.settings.network.MobileNetworkListFragment;
 import com.android.settings.network.NetworkDashboardFragment;
+import com.android.settings.notification.pushcompat.PushCompatSettings;
 import com.android.settings.network.NetworkProviderSettings;
 import com.android.settings.network.apn.ApnEditor;
 import com.android.settings.network.apn.ApnSettings;
@@ -507,6 +508,7 @@ public class SettingsGateway {
         SecurityInformationFragment.class.getName(),
         SecurityTimelineFragment.class.getName(),
         StatusBarSettings.class.getName(),
+        PushCompatSettings.class.getName(),
     };
 
     public static final String[] SETTINGS_FOR_RESTRICTED = {
