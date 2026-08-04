@@ -49,7 +49,10 @@ android_library {
         "src/**/*.java",
         "src/**/*.kt",
         "src/**/*.aidl",
-    ],
+    ] + select(soong_config_variable("benzeneos", "benzened"), {
+        true: ["benzened/enabled/**/*.kt"],
+        default: ["benzened/disabled/**/*.kt"],
+    }),
     exclude_srcs: [
     ],
     javac_shard_size: 50,
