@@ -38,6 +38,7 @@
         android:order="20"
         android:title="@string/pushcompat_relay_server_title"
         android:dialogTitle="@string/pushcompat_relay_server_url"
+        android:dialogMessage="@string/pushcompat_relay_server_change_warning"
         android:inputType="textUri"
         android:persistent="false"
         settings:controller="com.android.settings.notification.pushcompat.PushCompatBridgeUrlPreferenceController" />

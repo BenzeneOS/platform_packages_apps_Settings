@@ -436,6 +436,7 @@ For compatibility, this app can still see clipboard metadata, such as whether an
     <string name="pushcompat_retry">Retry</string>
     <string name="pushcompat_relay_server_title">Relay server</string>
     <string name="pushcompat_relay_server_url">Server URL</string>
+    <string name="pushcompat_relay_server_change_warning">Changing the server breaks existing web push subscriptions. Sites keep sending to the old server until you subscribe again.</string>
     <string name="pushcompat_invalid_relay_url">Enter a valid HTTPS URL</string>
     <string name="pushcompat_apps_title">Apps</string>
     <string name="pushcompat_apps_empty">No compatible apps found.</string>
